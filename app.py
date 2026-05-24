@@ -207,7 +207,7 @@ graph_col, chat_col = st.columns([6, 4])
 
 # ── LEFT: Graph ────────────────────────────────────────────────────────────────
 with graph_col:
-    st.subheader("Graphhh Explorerer")
+    st.subheader("Graph Explorer")
     st.caption("Hover nodes for details. Use the chat to highlight related nodes.")
 
     # Determine nodes to highlight from last chat response
